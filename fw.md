@@ -1,7 +1,7 @@
 ## FW
 
-1. Access IP Config (option 2)
-2. Config WAN via
+* Access IP Config (option 2)
+* Config WAN via
 
 2.a. Don't enable DHCP, your using a Static IP
 
