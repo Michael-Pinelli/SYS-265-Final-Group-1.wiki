@@ -57,7 +57,12 @@ https://i.imgur.com/0I8O8MY.png
 
 ## Test 10
 
-## Test 11
+## Test 11 - Use Ansible to install an APT package 
+* mgmt2 install packages on ubuntu
+
+```sudo ansible-playbook -i inventory.txt roles/apt.yml```
+
+![](https://i.imgur.com/A8VrLYv.png)
 
 ## Test 12 - Use Ansible to install a Yum package
 * mgmt2 install packages on centos 
