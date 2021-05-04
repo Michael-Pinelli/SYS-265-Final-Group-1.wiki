@@ -18,7 +18,7 @@
 ## Test 1
 
 Start by shutting off one of the DC servers, and proceed to log onto a workstation. 
-
+![](https://i.imgur.com/jKi7yeD.png)
 The picture shows not only are we still connected to the Domain, but that DC1 is offline but DC2 is still accessable
 
 
@@ -43,6 +43,7 @@ Start by shutting off one of the a DHCP server. In our network we had our DC ser
 ![](https://i.imgur.com/7OZIm5T.png)
 
 ## Test 5
+Below are Picture examples of the requested machines linked to a singular domain
 
 
 ## Test 6
