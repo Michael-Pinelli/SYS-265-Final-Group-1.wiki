@@ -54,7 +54,9 @@ Below are Picture examples of the requested machines linked to a singular domain
 
 
 ## Test 7
-
+Below are picture examples of Docker being installed on the requested machine, and Wordpress running on the device
+![](https://i.imgur.com/zYs8xuL.png)
+![](https://i.imgur.com/tpydCcU.png)
 
 ## Test 8
 
