@@ -44,7 +44,11 @@ Start by shutting off one of the a DHCP server. In our network we had our DC ser
 
 ## Test 5
 Below are Picture examples of the requested machines linked to a singular domain
-
+![](https://i.imgur.com/72Lv3G6.png)
+![](https://i.imgur.com/fzqBRrY.png)
+![](https://i.imgur.com/POT6gCc.png)
+![](https://i.imgur.com/4X5Zdfh.png)
+![](https://i.imgur.com/3QDtlqA.png)
 
 ## Test 6
 
