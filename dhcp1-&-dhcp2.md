@@ -40,3 +40,44 @@
 ```deployer             ALL=(ALL)             NOPASSWD: ALL```
 
 (This allows deployer to elevate without a password)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## DHCP Linux Redundancy
+1. Install dhcp server: 
+```yum install dhcp```
+1. In /etc/dhcp/dhcpd.conf enter the following configuations:
+2. For DHCP1: 
+```
+#
+# DHCP Server Configuation File
+# see /usr/share/doc/dhcp*/dhcpd.conf.example
+# see dhcpd.conf(5) man page
+#
+subnet 10.0.5.0 netmask 255.255.255.0 {
+        option routers 10.0.5.2;
+        option subnet-mask 255.255.255.0;
+        option domain-name "final.local";
+        option domain-name-servers 10.0.5.6;
+        range 10.0.5.110 10.0.5.149;
+}
+```
+3. For DHCP2:
+```
+#
+# DHCP Server Configuation File
+# see /usr/share/doc/dhcp*/dhcpd.conf.example
+# see dhcpd.conf(5) man page
+#
+subnet 10.0.5.0 netmask 255.255.255.0 {
+        option routers 10.0.5.2;
+        option subnet-mask 255.255.255.0;
+        option domain-name "final.local";
+        option domain-name-servers 10.0.5.5;
+        range 10.0.5.110 10.0.5.149;
+}
+```
+4. Restart DHCP server on both systems: 
+```systemctl restart dhcp```
+5. https://linuxconfig.org/what-is-dhcp-and-how-to-configure-dhcp-server-in-linux
+6. https://www.youtube.com/watch?v=fyG9t01_3Oc
