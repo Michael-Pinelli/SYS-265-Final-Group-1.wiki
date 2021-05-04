@@ -11,7 +11,7 @@
 | 9 | Create GPO that forces wallpaper to Workstations 1, 2, and MGMT1 | 9 |
 | 10 | Create GPO that shares Profiles and Home Directories to a DFS share | 10 |
 | 11 | Use Ansible to install an APT package | 11 |
-| 12 | Use Ansible to install a Yum package | [12](#Test 12 - Use Ansible to install a Yum package) |
+| 12 | Use Ansible to install a Yum package | [12](#Test-12---Use-Ansible-to-install-a-Yum-package) |
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or passwordless | 13 |
 | 14 | Use Ansible to add a new Windows Domain User | 14 |
 
@@ -64,7 +64,7 @@ https://i.imgur.com/0I8O8MY.png
 
 ![](https://i.imgur.com/A8VrLYv.png)
 
-# Test 12 - Use Ansible to install a Yum package
+## Test 12 - Use Ansible to install a Yum package
 * mgmt2 install packages on centos 
 
 ```sudo ansible-playbook -i inventory.txt roles/yum.yml```
