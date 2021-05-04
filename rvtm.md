@@ -1,15 +1,17 @@
-| VM Name | LAN IP | Description |
+| Requirements | Description | Test |
 | --- | --- | --- |
-| fw | 10.0.5.2 | pfSense Firewall |
-| dc1 | 10.0.5.5 | Server Core Domain Controller |
-| dc2 | 10.0.5.6 | Server Core Domain Controller |
-| dfs1 | 10.0.5. | Server Core File Server |
-| dfs2 | 10.0.5. | Server Core File Server |
-| dhcp1 | 10.0.5.30 | CentOS 7 DHCP |
-| dhcp2 | 10.0.5.31 | CentOS 7 DHCP |
-| util | 10.0.5.150 | CentOS 7 Application Server |
-| mgmt1 | 10.0.5.10 | Server GUI Domain Administration
-| w1 | DHCP 10.0.5.100-150 | CentOS DHCP Services |
-| w2 | DHCP 10.0.5.100-150 | CentOS DHCP Services |
-| mgmt2 | 10.0.5.175 | Ubuntu Asnible Controller |
-| docker 10.0.5.110 | Ubuntu Docker Server |
+| 1 | Redundant AD using Two Systems. Should be able to turn off 1 and still access AD and login via domain | 1 |
+
+
+
+
+
+
+
+
+
+
+
+Test 1:
+Turn off a device, ensure it's offline in the network
+https://i.imgur.com/gttCdko.png
