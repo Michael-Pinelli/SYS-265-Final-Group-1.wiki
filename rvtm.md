@@ -3,7 +3,7 @@
 | 1 | Redundant AD using Two Systems. Should be able to turn off 1 and still access AD and login via domain | 1 |
 | 2 | DHCP Should be redundant, take one down and demonstrate that the other fills in for the vacant DHCP server | 2 |
 | 3 | Demonstrate that your Ansible Controller can come in contact with other systems on the network and interact with them | 3 |
-| 4 | Deploy an application via Ansible to CentOS system | [4](#Test-4---Deploy-an-application-via-Ansible-to-CentOS-system) |
+| 4 | Deploy an application via Ansible to Util system | [4](#Test-4---Deploy-an-application-via-Ansible-to-Util-system) |
 | 5 | AD infrastructure, show that MGMT1, DC1, DC2, DFS1, DFS2 are joined to a domain + a linux system  | 5 |
 | 6 | AD security Group, Linux-Admins, members of this group should be able to sudo to root on one of the Linux Systems | 6 |
 | 7 | Install Docker and application of choice onto docker device | 7 |
@@ -35,8 +35,8 @@ Start by shutting off one of the a DHCP server. In our network we had our DC ser
 
 
 
-## Test 4 - Deploy an application via Ansible to CentOS system
-* mgmt2 deploy nginx via ansible to centos systems
+## Test 4 - Deploy an application via Ansible to Util system
+* mgmt2 deploy nginx via ansible to Util system
 
 ```sudo ansible-playbook -i inventory.txt roles/nginx.yml```
 
