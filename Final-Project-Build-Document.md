@@ -4,8 +4,8 @@
 ## Project VMs
 | VM Name | LAN IP | Description |
 | --- | --- | --- |
-| fw | 10.0.5.2 | pfSense Firewall |
-| dc1 | 10.0.5.5 | Server Core Domain Controller |
+| [fw](https://github.com/Michael-Pinelli/SYS-265-Final-Group-1/wiki/fw) | 10.0.5.2 | pfSense Firewall |
+| [dc1](https://github.com/Michael-Pinelli/SYS-265-Final-Group-1/wiki/dc) | 10.0.5.5 | Server Core Domain Controller |
 | dc2 | 10.0.5.6 | Server Core Domain Controller |
 | dfs1 | 10.0.5. | Server Core File Server |
 | dfs2 | 10.0.5. | Server Core File Server |
