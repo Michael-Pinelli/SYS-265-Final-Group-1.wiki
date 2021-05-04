@@ -15,7 +15,7 @@
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or passwordless | 13 |
 | 14 | Use Ansible to add a new Windows Domain User | 14 |
 
-Test 1
+## Test 1
 
 Start by shutting off one of the DC servers, and proceed to log onto a workstation. 
 
@@ -26,36 +26,46 @@ The next picture shows us on MGMT1, still able to access AD functions despite DC
 https://i.imgur.com/O9NXCTL.png
 
 
-Test 2
+## Test 2
 
 Start by shutting off one of the a DHCP server. In our network we had our DC servers networked to 10.0.5.5 and 10.0.5.6. In the below picture we shut off DC1, 10.0.5.5, and demonstrate it's offline with a ping. We proceed to release our IP and obtain a new one within our paramaters, showing DC2, 10.0.5.6, is working.
 https://i.imgur.com/0I8O8MY.png
 
 
-Test 3
+## Test 3
 
 
 
-Test 4
+## Test 4
 
 
-Test 5
+## Test 5
 
 
-Test 6
+## Test 6
 
 
-Test 7
+## Test 7
 
 
-Test 8
-
-
-
-Test 9
-
-
-Test 10
+## Test 8
 
 
 
+## Test 9
+
+
+## Test 10
+
+## Test 11
+
+## Test 12 - Use Ansible to install a Yum package
+* mgmt2 install packages on centos 
+
+```sudo ansible-playbook -i inventory.txt roles/yum.yml```
+
+![](https://i.imgur.com/mp9btv6.png)
+
+## Test 13
+
+## Test 14
