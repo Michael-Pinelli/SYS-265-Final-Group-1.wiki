@@ -33,3 +33,36 @@
 ```Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true```
 
 ```New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force```
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## GPO
+
+1. Install the Group Policy Management Tools to MGMT01
+2. Navigate to 'Tools' in the Server Management GUI, and select 'Group Policy Management'
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+## Enable Remote Desktop
+
+1. Inside the Group Policy Management GUI, navigate down the forest of the domain and find the 'Default Domain Policy'. Right click and select Edit
+2. Find Computer Configuration >> Policy >> Administrative Templates >> Windows Component >> Remote Desktop Services >> Remote Desktop Host >> Connections.
+3. Locate and Enable 'Allow Users to connect remotely by using Remote Desktop Services'
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+## Force Wallpaper
+
+1. Inside the Group Policy Management GUI, navigate down the forest of the domain and find the 'Default Domain Policy'. Right click and select Edit
+2. Find User Configuration >> Administrative Templates >> Desktop
+3. Locate and edit 'Desktop Wallpaper' to suit the necessary Wallpaper for the network, Ensure that your PNG is stored in the proper Share so it can distribute to the other networks. 
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+## User Movement Group Policy
+1. Inside the Group Policy Management GUI, navigate down the forest of the domain and find the 'Default Domain Policy'. Right click and select Edit
+2. Find Computer Configuration >> Administrative Templates >> System >> User Profiles >> Set User Home Folder. 
+3. Properly address the options so that data automatically moves here, as well as is stored there.
