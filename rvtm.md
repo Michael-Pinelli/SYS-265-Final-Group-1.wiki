@@ -23,13 +23,12 @@ The picture shows not only are we still connected to the Domain, but that DC1 is
 
 
 The next picture shows us on MGMT1, still able to access AD functions despite DC1 being offline, thus proving DC2 is still available and performing.
-https://i.imgur.com/O9NXCTL.png
-
+![](https://i.imgur.com/O9NXCTL.png)
 
 ## Test 2
 
 Start by shutting off one of the a DHCP server. In our network we had our DC servers networked to 10.0.5.5 and 10.0.5.6. In the below picture we shut off DC1, 10.0.5.5, and demonstrate it's offline with a ping. We proceed to release our IP and obtain a new one within our paramaters, showing DC2, 10.0.5.6, is working.
-https://i.imgur.com/0I8O8MY.png
+![](https://i.imgur.com/0I8O8MY.png)
 
 
 ## Test 3
