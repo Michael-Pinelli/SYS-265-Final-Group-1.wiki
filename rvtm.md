@@ -3,7 +3,7 @@
 | 1 | Redundant AD using Two Systems. Should be able to turn off 1 and still access AD and login via domain | 1 |
 | 2 | DHCP Should be redundant, take one down and demonstrate that the other fills in for the vacant DHCP server | 2 |
 | 3 | Demonstrate that your Ansible Controller can come in contact with other systems on the network and interact with them | 3 |
-| 4 | Deploy an application via Ansible to Util system | 4 |
+| 4 | Deploy an application via Ansible to CentOS system | 4 |
 | 5 | AD infrastructure, show that MGMT1, DC1, DC2, DFS1, DFS2 are joined to a domain + a linux system  | 5 |
 | 6 | AD security Group, Linux-Admins, members of this group should be able to sudo to root on one of the Linux Systems | 6 |
 | 7 | Install Docker and application of choice onto docker device | 7 |
@@ -36,8 +36,12 @@ https://i.imgur.com/0I8O8MY.png
 
 
 
-## Test 4
+## Test 4 - Deploy an application via Ansible to CentOS system
+* mgmt2 deploy nginx via ansible to centos systems
 
+```sudo ansible-playbook -i inventory.txt roles/nginx.yml```
+
+![](https://i.imgur.com/7OZIm5T.png)
 
 ## Test 5
 
@@ -71,6 +75,16 @@ https://i.imgur.com/0I8O8MY.png
 
 ![](https://i.imgur.com/mp9btv6.png)
 
-## Test 13
+## Test 13 - Use Ansible to add a new Linux local user can be an SSH user or passwordless
+* mgmt2 add a local user via ansible
 
-## Test 14
+```sudo ansible-playbook -i inventory.txt roles/newuser_ubuntu.yml```
+
+![](https://i.imgur.com/Fqb8T6K.png)
+
+## Test 14 - Use Ansible to add a new Windows Domain User
+* mgmt2 add a domain user to final.local via ansible
+
+```sudo ansible-playbook -i inventory.txt roles/newuser_domain.yml```
+
+![](https://i.imgur.com/4Qqofn8.png)
